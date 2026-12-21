@@ -10,7 +10,7 @@ I build autonomous AI agent architectures, security auditing tools, and real-tim
 
 Focus: Securing agentic toolchains, auditing third-party skills, and countering live social-engineering threats.
 - **DinoScan & OpenClaw Security Contributions:** Built an open-source static security scanner to audit and verify agent skills, plugins, and execution files before runtime, alongside security hardening contributions to the OpenClaw ecosystem.
-- **DinoScan Guard (Telegram):** [@DinoScanGuardBot](https://t.me/DinoScanGuardBot) — send a public GitHub repo or file, get a static security scan with line-by-line findings before you run it. Free tier available; clean means no known threats found, not a guarantee of safety.
+- **DinoScan Guard (Telegram):** [@DinoScanGuardBot](https://t.me/DinoScanGuardBot) — send a public GitHub repo or file, get a static security scan with line-by-line findings before you run it. Free tier: 10 GitHub scans/day in DM plus a `/sample` demo; Builder adds batch scanning and an included Group Pro seat. Clean means no known threats found, not a guarantee of safety.
 - **Adversarial OSINT & Threat Intelligence:** Conducted end-to-end forensic mapping of coordinated multi-account scam networks on Telegram—tracking account creation waves, behavioral patterns, and operational security lapses to build actionable defense playbooks and automated verification workflows.
 
 ### 2. Autonomous Agent Architectures & Workflow Engines
