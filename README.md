@@ -1,4 +1,6 @@
-# Rex Duvall — AI Security & Agentic Systems Engineer
+# Rex Duvall
+
+AI Security & Agentic Systems Engineer
 
 Wichita, KS · [Telegram bot showcase](https://github.com/RekitRex21/telegram-community-bot-showcase)
 
